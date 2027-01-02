@@ -1,0 +1,13 @@
+{
+  "name": "jalraksha",
+  "version": "1.0.0",
+  "description": "JALRAKSHA — Smart Rooftop Rainwater Harvesting Feasibility & Awareness System",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix client install --include=dev && npm --prefix client run build && npm --prefix server install",
+    "start": "npm --prefix server start"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
